@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main() {
+   int mt,ch,py,eg,cs;
+   float sum;
+    printf("enter marks in maths:");
+    scanf("%d",&mt);
+    printf("enter marks in chemistry:");
+    scanf("%d",&ch);
+    printf("enter marks in physics:");
+    scanf("%d",&py);
+    printf("enter marks in english:");
+    scanf("%d",&eg);
+    printf("enter marks in computer science:");
+    scanf("%d",&cs);
+    sum=mt+ch+py+eg+cs;
+    printf("sum=%f",sum);
+    printf("\n");
+    printf("percentage=%f",(sum*100)/500);
+
+    return 0;
+}
